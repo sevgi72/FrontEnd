@@ -1,0 +1,190 @@
+/* -------------------- General Body -------------------- */
+body {
+    font-family: "Linux Libertine", Georgia, serif;
+    background-color: #ffffff;
+    color: #202122;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0 2%;
+}
+
+/* -------------------- Headings -------------------- */
+h1, h2, h3, h4 {
+    font-family: Arial, sans-serif;
+    color: #202122;
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
+}
+
+h1 {
+    font-size: 2em;
+    border-bottom: 1px solid #a2a9b1;
+    padding-bottom: 0.3em;
+}
+
+h2 {
+    font-size: 1.5em;
+    border-bottom: 1px solid #c9c9c9;
+    padding-bottom: 0.2em;
+}
+
+/* -------------------- Paragraphs & Links -------------------- */
+p {
+    margin: 0.8em 0;
+    font-size: 1em;
+}
+
+a {
+    color: #0645ad;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* -------------------- Horizontal Rules -------------------- */
+hr {
+    border: 0;
+    height: 1px;
+    background: #a2a9b1;
+    margin: 1em 0;
+}
+
+/* -------------------- Forms -------------------- */
+form {
+    margin: 1em 0;
+}
+
+input[type="text"] {
+    padding: 5px;
+    border: 1px solid #a2a9b1;
+    border-radius: 2px;
+}
+
+input[type="radio"] {
+    margin-right: 5px;
+}
+
+/* -------------------- Nav Links -------------------- */
+.nav-link {
+    margin-right: 10px;
+    font-size: 0.9em;
+}
+
+/* -------------------- Page Layout -------------------- */
+.page-container {
+    display: flex;         /* left + right layout */
+    gap: 30px;             /* spacing between content and menu */
+}
+
+/* Main content (left side) */
+.main-content {
+    flex: 3;               /* take 3/4 of width */
+}
+
+/* Menu content (right side) */
+.menu {
+    flex: 1;               /* take 1/4 of width */
+    background-color: #f2f2f2;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Images inside menu */
+.menu img {
+    width: 100%;
+    max-width: 200px;
+    margin-bottom: 5px;
+}
+
+/* Links inside menu */
+.menu a {
+    display: block;
+    padding: 5px 0;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #007BFF; /* blue hover */
+}
+
+/* Forms inside menu */
+.menu form {
+    margin-bottom: 15px;
+}
+
+.menu label {
+    display: block;
+    margin: 3px 0;
+}
+
+/* -------------------- Lists -------------------- */
+
+/* Default vertical lists (all except horizontal-footer list) */
+ul {
+    list-style: none; /* remove bullets */
+    padding-left: 0;
+    margin: 0.5em 0;
+}
+
+/* Nested lists (like History -> Antiquity, Modern history) */
+ul li ul {
+    padding-left: 20px; /* indent nested items */
+}
+
+ul li ul li {
+    background: none;
+    border: none;
+    padding: 2px 0;
+}
+
+/* Footer horizontal list only */
+ul.horizontal-list {
+    display: flex;      /* items side by side */
+    flex-wrap: wrap;    /* wrap to next line if needed */
+    gap: 15px;          /* space between items */
+    padding: 0;
+    margin: 1em 0;
+}
+
+ul.horizontal-list li {
+    padding: 5px 10px;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+ul.horizontal-list li:hover {
+    background-color: #ddd;
+    cursor: pointer;
+}
+
+/* -------------------- Images -------------------- */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0.5em 0;
+}
+
+/* -------------------- Audio -------------------- */
+audio {
+    margin: 0.5em 0;
+}
+
+/* -------------------- Footer / small text -------------------- */
+footer, .horizontal-list {
+    font-size: 0.8em;
+    color: #54595d;
+}
+
+span {
+    font-weight: bold;
+}
+
+sup {
+    font-size: 0.8em;
+}
