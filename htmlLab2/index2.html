@@ -1,112 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Nurton Product Card</title>
     <link rel="stylesheet" href="./css/style2.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-
 <body>
-    <div class="page">
-        <div class="title">
-            <div class="left">
-                <div class="heading-line">
-                </div>
-                <div class="arrow">
-                    <a href=""><i style="color:white" class="fa-solid fa-arrow-left"></i></a>
-                </div>
-            </div>
-            <div class="header">
-                <div class="headdd1">
-                    <h3>NEW</h3>
 
-                </div>
-                <div class="headdd2">
-                    <h3> PRODUCTS</h3>
-                </div>
+    <div class="product-card">
+        <div class="card-header">
+            <div class="blue-accent">
+                <i class="fa-solid fa-arrow-left"></i>
             </div>
+            <div class="category-tag">NEW PRODUCTS</div>
         </div>
-        <div class="content">
-        </div>
-        <div class="main">
-            <div class="main-left">
-                <div class="heading">
-                    <h1>Nurton</h1>
-                </div>
-                <div class="heading-exp">
-                    <h4 style="color:rgb(162, 164, 166)">OFFICE CHAIR</h4>
-                </div>
-                <div class="price">
-                    <h4>$210.00</h4>
-                </div>
-                <div class="main-picture">
-                    <img src="./images/OIP (2).webp">
-                </div>
+
+        <div class="card-main">
+            <div class="product-titles">
+                <h1 class="brand-name">Nurton</h1>
+                <h4 class="product-type">OFFICE CHAIR</h4>
+                <div class="price">$210.00</div>
             </div>
-            <div class="main-right">
-                <div class="descr">
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum exercitationem harum porro odio nisi
-                    vero
-                    perferendis ut dolorem facilis. Corporis nesciunt tempore nihil saepe corrupti. Iusto odio mollitia
-                    qui
-                    recusandae cumque itaque assumenda cum dolores id, illo excepturi repudiandae reprehenderit,
-                    voluptatum
-                    minima soluta. Dicta repudiandae aperiam, amet itaque distinctio vel?
-                </div>
-                <div class="info">
-                    <p>In stock</p>
-                </div>
-                <div class="in-whole">
+
+            <div class="product-details">
+                <p class="description">
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequatur accusamus quod ipsam tempore quasi aut sunt, nisi eveniet eaque ipsa aperiam maxime eligendi fuga voluptatibus, quo libero voluptates sapiente ratione voluptatum ad suscipit consectetur tempora. In provident impedit aliquam alias officia dolores, asperiores enim delectus minima nobis nam nemo voluptatem!
+                </p>
+                <div class="stock-status">In stock</div>
+                <div class="rating-box">
                     <div class="stars">
-                        <div class="star-icon">
-                            <a href=""><i style="color:rgb(214, 214, 81)" class="fa-solid fa-star"></i></a>
-                        </div>
-                        <div class="star-icon">
-                            <a href=""><i style="color:rgb(214, 214, 81)" class="fa-solid fa-star"></i></a>
-                        </div>
-                        <div class="star-icon">
-                            <a href=""><i style="color:rgb(214, 214, 81)" class="fa-solid fa-star"></i></a>
-                        </div>
-                        <div class="star-icon">
-                            <a href=""><i style="color:rgb(214, 214, 81)" class="fa-solid fa-star"></i></a>
-                        </div>
-                        <div class="star-icon">
-                            <a href=""><i style="color:rgb(214, 214, 81)" class="fa-regular fa-star"></i></a>
-                        </div>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
                     </div>
-                    <div class="exp">
-                        <p>(64 remains)</p>
-                    </div>
-                </div>
-
-            </div>
-
-
-        </div>
-        <div class="footer">
-            <div class="line">
-                <div class="blue-line"> </div>
-                <div class="white-line"></div>
-            </div>
-            <div class="footer-struct">
-                <div class="footer-left">
-                    <p>RECOMMENDED BY</p>
-                    <h3 style="color:blue">ANDREW PALMER</h3>
-                </div>
-                <div class="footer-right">
-                    <div class="cart">
-                        <h1>Add to card</h1>
-                    </div>
+                    <span class="reviews-count">(64 reviews)</span>
                 </div>
             </div>
         </div>
 
+        <div class="product-image">
+            <img src="./images/download (1).jpg" alt="Chair">
+        </div>
+
+        <div class="card-footer">
+            <div class="footer-line">
+                <div class="blue-segment"></div>
+            </div>
+            <div class="footer-content">
+                <div class="recommended">
+                    <span class="label">RECOMMENDED BY</span>
+                    <h3 class="name">ANDREW PALMER</h3>
+                </div>
+                <button class="add-to-cart-btn">Add to cart</button>
+            </div>
+        </div>
     </div>
-</body>
 
+</body>
 </html>
