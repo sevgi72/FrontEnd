@@ -1,0 +1,170 @@
+.heading-coloring::after {
+    content: "";
+    display: block;
+    height: 10px;
+    width: 150px;
+    margin-top: 5px;
+    margin-left:10px;
+    background: linear-gradient(90deg,
+        rgba(155, 42, 42, 1) 0%,
+        rgba(154, 90, 44, 1) 7%,
+        rgba(150, 145, 52, 1) 14%,
+        rgba(103, 153, 60, 1) 21%,
+        rgba(69, 168, 69, 1) 30%,
+        rgba(78, 183, 159, 1) 40%,
+        rgba(82, 191, 180, 1) 48%,
+        rgba(87, 199, 195, 1) 57%,
+        rgba(120, 169, 204, 1) 66%,
+        rgba(129, 125, 202, 1) 74%,
+        rgba(181, 98, 214, 1) 85%,
+        rgba(218, 90, 180, 1) 93%,
+        rgba(237, 83, 101, 1) 100%
+    );
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+#profile {
+    width: 350px;
+    background: #fff;
+    border-radius: 20px;
+    text-align: center;
+}
+
+
+.heading-picture-background img {
+    width: 100%;
+    height: 150px;
+}
+
+.heading-picture-person img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    object-fit: cover;
+    margin-left:0;
+}
+
+
+.header {
+    margin-top: 70px;
+    margin-left: 24px;
+}
+
+.header h1 {
+    font-size: 22px;
+    color: #333;
+}
+
+
+.desc {
+    padding: 10px 25px;
+
+}
+
+.desc p {
+    font-size: 14px;
+    color: #777;
+}
+
+
+.following-info {
+    margin-top: 15px;
+    display:flex;
+    justify-content:space-evenly;
+    margin-bottom:40px;
+
+}
+
+.count{
+    font-weight: bold;
+}
+
+.about{
+    display:flex; 
+    margin-top:10%; 
+}
+.heading-picture-background{
+    position:relative;
+}
+.follow-button{
+    position:absolute;
+    top:5px;
+    right:5px;
+    border-radius: 35%;
+    border: 10px solid white;
+    background-color: white;
+    color:black;
+}
+.image{
+    display:block;
+}
+.heading-picture-person{
+    top:70px;
+    left:0px;
+}
+.info{
+    display:flex;
+}
+.info2{
+    margin-top:-50px;
+}
+.text2 {
+    text-align: left;
+}
+.instagram{
+    margin-top:15px;
+}
+.twitter{
+    margin-top:15px;
+}
+.threads{
+    margin-top:15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
