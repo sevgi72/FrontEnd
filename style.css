@@ -1,0 +1,17 @@
+
+*{
+    box-sizing:border-box;
+    margin:0 auto;
+}
+.marks{
+    padding:20px;
+    margin-top:20px;
+}
+h2{
+    padding:20px;
+    margin-top:20px;
+}
+.result{
+    padding:20px;
+    margin-top:20px;
+}
