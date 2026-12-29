@@ -1,0 +1,95 @@
+#page {
+    width:100vw;
+    height:100vh;
+    background: #45a87d;
+    background: linear-gradient(90deg, rgba(69, 168, 125, 1) 30%, rgba(129, 125, 202, 1) 74%);
+    position:relative;
+    display:flex;
+    justify-content:center; 
+    align-items:center;
+}
+.cards{
+    display:flex;
+    gap:40px;
+}
+.card{
+  
+    width: 353px;
+    height:550px;
+    background-color: white;
+    border-radius:20px;
+    top:200px;
+    left:100px;
+
+}
+.header .image img{
+    width:auto;
+    height:235px;
+    margin-left:0px;
+    border-top-left-radius:20px;
+    border-top-right-radius:20px;
+}
+
+.main .button1 h3{
+    background-color:rgb(0, 140, 255);
+    display:inline-block;
+    border-color: rgba(27, 113, 183, 0.76);
+    border-radius:12%;
+    font-weight: normal;
+    padding:3px;
+    margin-left:5px;
+    margin-top:5px; 
+}
+.main .button3 h3{
+    background-color:rgb(240, 40, 4);
+    display:inline-block;
+    border-color: rgba(228, 49, 22, 0.76);
+    border-radius:12%;
+    font-weight: normal;
+    padding:3px;
+    margin-left:5px;
+    margin-top:5px; 
+}
+.main .button2 h3{
+    background-color:rgb(238, 231, 7);
+    display:inline-block;
+    border-color: rgba(231, 242, 19, 0.76);
+    border-radius:12%;
+    font-weight: normal;
+    padding:3px;
+    margin-left:5px;
+    margin-top:5px; 
+}
+
+
+.main .header h2{
+    margin-top:-10px;
+    margin-left:5px;
+}
+.main .desc p{
+    text-align:left;
+    margin:10px 5px; 
+   
+}
+.footer .img img{
+    border-radius:50%;
+    width:50px;
+    height:50px;
+    margin-top:20px;
+    margin-left:20px;
+}
+.footer {
+    display:flex;
+    gap:5px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.footer .name {
+    margin-top:-1px;
+    margin-left:15px;
+}
+.footer .about {
+    color:gray;
+    margin-top:20px;
+    margin-left:-70px;
+}
